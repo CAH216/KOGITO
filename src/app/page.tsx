@@ -113,24 +113,6 @@ export default async function Home() {
                 </Link>
               </div>
               
-              <div className="mt-8 flex items-center gap-4 text-sm text-slate-500">
-                <div className="flex -space-x-3">
-                  {[
-                    "https://randomuser.me/api/portraits/women/68.jpg",
-                    "https://randomuser.me/api/portraits/men/32.jpg",
-                    "https://randomuser.me/api/portraits/women/44.jpg",
-                    "https://randomuser.me/api/portraits/men/86.jpg"
-                  ].map((src, i) => (
-                    <div key={i} className="w-10 h-10 rounded-full border-2 border-white overflow-hidden relative shadow-sm">
-                        <img src={src} alt="Member" className="object-cover w-full h-full" />
-                    </div> 
-                  ))}
-                  <div className="w-10 h-10 rounded-full border-2 border-white bg-slate-50 flex items-center justify-center text-xs font-bold text-slate-600 shadow-sm">
-                    +1k
-                  </div>
-                </div>
-                <p>Rejoint par +1,000 familles cette semaine</p>
-              </div>
             </div>
 
             {/* Visual Content - Interface Mockup */}
@@ -294,8 +276,8 @@ export default async function Home() {
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                {[
-                  { name: "Mathématiques", icon: "📐", count: "1200+ Exos" },
-                  { name: "Physique-Chimie", icon: "🧪", count: "850+ Exos" },
+                  { name: "Mathématiques", icon: "📐", count: "Algèbre & Géométrie" },
+                  { name: "Physique-Chimie", icon: "🧪", count: "Mécanique & Chimie" },
                   { name: "Français", icon: "📚", count: "Grammaire & Littérature" },
                   { name: "Anglais", icon: "🇬🇧", count: "Oral & Écrit" },
                   { name: "Histoire-Géo", icon: "🌍", count: "Cartes & Dates" },
@@ -446,9 +428,6 @@ export default async function Home() {
                               <div className="flex-1">
                                  <div className="flex justify-between">
                                     <h5 className="font-bold text-slate-800 text-sm">{tutor.name}</h5>
-                                    <div className="flex items-center text-yellow-500 text-xs">
-                                       <Star className="w-3 h-3 fill-current" /> {tutor.rating}
-                                    </div>
                                  </div>
                                  <p className="text-xs text-slate-500">{tutor.role}</p>
                               </div>
@@ -470,7 +449,7 @@ export default async function Home() {
                   <ul className="space-y-4">
                      <li className="flex items-center text-slate-700">
                         <CheckCircle className="w-5 h-5 text-green-500 mr-3" />
-                        Profils détaillés avec avis d'autres élèves
+                        Profils détaillés de chaque tuteur
                      </li>
                      <li className="flex items-center text-slate-700">
                         <CheckCircle className="w-5 h-5 text-green-500 mr-3" />

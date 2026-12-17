@@ -113,7 +113,6 @@ export default function TutorsPage() {
         </div>
 
         <div className="mt-16 text-center">
-            <p className="text-slate-500 mb-6">Affichage de 8 tuteurs sur 124 disponibles</p>
             <button className="px-8 py-4 bg-white border border-slate-200 text-slate-600 font-bold rounded-xl hover:bg-slate-50 transition-colors shadow-sm">
                 Charger plus de tuteurs
             </button>
@@ -130,9 +129,6 @@ function TutorCard({ name, subject, level, rating, reviews, school, image, hourl
             <div className="relative mb-4">
                 <div className="relative w-full h-48 rounded-xl overflow-hidden">
                     <Image src={image} alt={name} fill className="object-cover" />
-                </div>
-                <div className="absolute top-2 right-2 bg-white/90 backdrop-blur px-2 py-1 rounded-lg text-xs font-bold text-slate-900 flex items-center gap-1 shadow-sm">
-                    <Star className="w-3 h-3 text-amber-400 fill-amber-400" /> {rating} <span className="text-slate-400 font-normal">({reviews})</span>
                 </div>
             </div>
             
