@@ -13,7 +13,7 @@ An AI homework tutor for middle and high school students. It guides students to 
 - **Long-term memory.** After a session, a second model call extracts lasting facts about the student (what they struggle with, what works for them). The most important ones are added to the next session's prompt.
 - **Concept mastery.** Concepts are stored as a graph. Each session updates the student's mastery score, with XP and badges on top.
 - **Live tutoring.** Parents search for tutors, book sessions, and pay. Sessions run over WebRTC video.
-- **Schools.** A school admin manages classes, teachers and parents, and sets rules the AI must follow for their students.
+- **Schools.** A school admin manages classes, teachers and parents, and writes rules for the AI tutor. The rules are stored; applying them to sessions is next.
 - **Usage quotas.** Each student has a chat quota tied to the family's plan.
 
 ## Roles
